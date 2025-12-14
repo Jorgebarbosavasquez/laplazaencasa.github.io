@@ -13,7 +13,7 @@
       color: #333;
     }
     .container {
-      max-width: 800px;
+      max-width: 900px;
       margin: auto;
       background: #ffffff;
       padding: 20px;
@@ -21,6 +21,7 @@
     h1 {
       text-align: center;
       color: #2e7d32;
+      margin-bottom: 5px;
     }
     h2 {
       color: #2e7d32;
@@ -34,18 +35,47 @@
     }
     .box {
       background: #f1f8e9;
-      padding: 15px;
-      border-radius: 8px;
+      padding: 16px;
+      border-radius: 10px;
       margin-bottom: 15px;
     }
     .highlight {
       font-weight: bold;
+    }
+    a.whatsapp-btn {
+      display: block;
+      text-decoration: none;
+      background: #25D366;
+      color: #ffffff;
+      padding: 14px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 12px;
+    }
+    a.whatsapp-btn:hover {
+      background: #1ebe5d;
+    }
+    ul, ol {
+      padding-left: 20px;
     }
     footer {
       text-align: center;
       margin-top: 30px;
       font-style: italic;
       color: #555;
+    }
+    .fixed-whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: #fff;
+      padding: 15px 18px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
     }
   </style>
 </head>
@@ -56,21 +86,21 @@
 
     <h2>🥕 ¿Quiénes somos?</h2>
     <p>
-      Este emprendimiento nace del trabajo honesto de <span class="highlight">un campesino con más de 15 años de experiencia en la plaza mayorista</span>. 
-      Conocemos el campo, respetamos el esfuerzo del productor y sabemos cuidar el bolsillo de quienes confían en nosotros.
+      Somos un <span class="highlight">negocio familiar</span> nacido del trabajo honesto de un campesino con <span class="highlight">más de 15 años de experiencia en la plaza mayorista</span>.
+      Conocemos el campo, respetamos el esfuerzo del productor y cuidamos cada peso de nuestros clientes.
     </p>
     <p>
-      Compramos directamente a campesinos y proveedores de confianza, escogiendo producto fresco, rendidor y a precio justo, 
-      para llevarlo hasta tu hogar.
+      Compramos directamente en la plaza y a proveedores de confianza, escogiendo producto fresco, rendidor y a precio justo,
+      para llevarlo hasta tu hogar en Fusagasugá.
     </p>
-    <p><em>Negocio familiar, palabra cumplida y respeto por el dinero del cliente.</em></p>
+    <p><em>Palabra cumplida, trato justo y respeto por el dinero del cliente.</em></p>
 
     <h2>🛒 Nuestros mercados</h2>
-    <p><em>Los productos pueden variar según cosecha y temporada. Siempre cuidamos que el mercado rinda y valga lo que pagas.</em></p>
+    <p><em>Los productos pueden variar según cosecha y temporada. Siempre garantizamos que el mercado rinda y valga lo que pagas.</em></p>
 
     <div class="box">
       <strong>🔸 Mercado Familiar – $50.000</strong><br />
-      Pensado para el diario de la casa. Frutas, verduras y básicos frescos para la semana.
+      Ideal para el diario de la casa. Frutas, verduras y básicos frescos para la semana.
     </div>
 
     <div class="box">
@@ -88,27 +118,41 @@
       <li>Escríbenos por WhatsApp</li>
       <li>Elige tu mercado</li>
       <li>Confirmamos disponibilidad</li>
-      <li>Recibes en la puerta de tu casa</li>
+      <li>Entregamos en la puerta de tu casa</li>
     </ol>
     <p><strong>📦 Envío gratis en Fusagasugá – casco urbano</strong></p>
 
-    <h2>📆 Días y horarios de entrega</h2>
+    <h2>📆 Días y horarios de atención</h2>
     <p>
       <strong>Martes a sábado</strong><br />
       8:00 a.m. – 12:00 m.<br />
       <em>Los lunes no hay mercado fresco.</em>
     </p>
 
-    <h2>📲 Pedidos y contacto</h2>
+    <h2>📲 Pedidos rápidos por WhatsApp</h2>
+    <p><strong>Haz tu pedido en un solo clic:</strong></p>
+
+    <a class="whatsapp-btn" href="https://wa.me/573213970484?text=Hola%2C%20quiero%20pedir%20el%20Mercado%20Familiar%20de%20%2450.000" target="_blank">
+      🟢 Pedir Mercado Familiar – $50.000
+    </a>
+
+    <a class="whatsapp-btn" href="https://wa.me/573213970484?text=Hola%2C%20quiero%20pedir%20el%20Mercado%20Ahorro%20de%20%24100.000" target="_blank">
+      🟢 Pedir Mercado Ahorro – $100.000
+    </a>
+
+    <a class="whatsapp-btn" href="https://wa.me/573213970484?text=Hola%2C%20quiero%20pedir%20el%20Mercado%20Completo%20de%20%24150.000" target="_blank">
+      🟢 Pedir Mercado Completo – $150.000
+    </a>
+
     <p><strong>WhatsApp:</strong> 321 397 0484 (temporal)</p>
-    <p><strong>Zona de atención:</strong> Fusagasugá – Casco urbano</p>
+    <p><strong>Zona de atención:</strong> Fusagasugá – casco urbano</p>
     <p><em>Próximamente número exclusivo del negocio.</em></p>
 
     <h2>🤝 Nuestro compromiso</h2>
     <ul>
       <li>Producto fresco de plaza</li>
       <li>Precio justo</li>
-      <li>Apoyo directo al campesino</li>
+      <li>Respeto al campesino y al cliente</li>
       <li>Cumplimos con peso, calidad y entrega</li>
     </ul>
 
@@ -116,5 +160,10 @@
       La Plaza En Casa – Mercado honesto que cuida tu bolsillo
     </footer>
   </div>
+
+  <!-- Botón fijo de WhatsApp -->
+  <a class="fixed-whatsapp" href="https://wa.me/573213970484" target="_blank">
+    💬 WhatsApp
+  </a>
 </body>
 </html>
